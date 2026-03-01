@@ -1,0 +1,11 @@
+subject,title,url,type,tags
+Math,Essence of Calculus - Video,https://youtu.be/calculus_video,video,calculus;concepts;explanations
+Math,Calculus Practice Problems PDF,https://example.com/calculus_pdf,pdf,calculus;problems;practice
+Physics,Mechanics Crash Course,https://youtu.be/mechanics,video,mechanics;concepts;problems
+Physics,Electrostatics Notes,https://example.com/electro_pdf,pdf,electrostatics;notes
+Chemistry,Organic Chemistry Basics,https://youtu.be/organic_basics,video,organic;reactions;concepts
+Chemistry,Inorganic Quick Revision,https://example.com/inorg_notes,pdf,inorganic;tables;revision
+English,Grammar Fundamentals,https://example.com/grammar,pdf,grammar;writing;rules
+English,Reading Comprehension Tips,https://youtu.be/reading_tips,video,reading;comprehension
+ComputerScience,Python Loops Tutorial,https://youtu.be/python_loops,video,python;loops;basics
+ComputerScience,Data Structures Cheatsheet,https://example.com/ds_cheatsheet,pdf,ds;arrays;linkedlist

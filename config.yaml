@@ -1,0 +1,6 @@
+baseline_hours:
+  aptitude: 3
+  coding: 2
+subjects:
+- aptitude
+- coding
